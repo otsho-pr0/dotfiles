@@ -1,6 +1,6 @@
 [core]
 	editor = nvim
-	autocrlf = true
+	autocrlf = input
 [difftool "nvim"]
 	cmd = "nvim -d $LOCAL $REMOTE"
 [user]
